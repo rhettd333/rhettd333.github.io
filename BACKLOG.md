@@ -18,6 +18,9 @@ Weekly scrum seeding, Nov 16, 2026: 5 new ideas from a ChatGPT ideation pass thr
 
 Weekly scrum seeding, Nov 23, 2026: 5 new ideas from a ChatGPT ideation pass through the signed-in Codex channel. Three autonomous items kept (A29, A30, A31). One gated item kept (G24, in Ready Gated). One raw idea dropped: section deep links duplicate the live section ids (introduction, background, outside-work, elsewhere) and were already dropped for that reason on Oct 26, 2026 and again on Nov 16, 2026.
 
+Weekly scrum, Nov 30, 2026: 5 new ideas from a ChatGPT ideation pass through the signed-in Codex channel. One autonomous item kept (A32). Four raw ideas dropped as duplicates of Done work: outbound link health checks duplicate A1 and A21, a general accessibility pass duplicates A2, external link destination clarity is already met by the plain LinkedIn, X, and Boston Capital Strategy link labels, and image failure presentation duplicates A30.
+
+- A32 Narrow-screen and text-zoom check. Test the four sections at small viewport widths and at 200 percent text zoom, and fix any clipping, overflow, or awkward navigation found without changing visible copy. P7 E3 Rank 61.
 - A31 Copy-and-paste check. Verify that copying the introduction and the profile links from the live page produces clean and usable text on desktop and mobile, and fix any markup gap found without changing visible copy. P5 E2 Rank 44.
 
 ## Ready Gated
