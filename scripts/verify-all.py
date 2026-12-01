@@ -13,6 +13,7 @@ import sys
 SCRIPTS = (
     "check-metadata.py",
     "check-fallback.py",
+    "check-responsive.py",
     "check-links.py",
     "check-indexability.py",
     "check-canonical.py",
