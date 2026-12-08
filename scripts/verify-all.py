@@ -14,6 +14,7 @@ SCRIPTS = (
     "check-metadata.py",
     "check-fallback.py",
     "check-copy-paste.py",
+    "check-outbound-links.py",
     "check-responsive.py",
     "check-links.py",
     "check-indexability.py",
