@@ -24,7 +24,11 @@ Weekly scrum seeding, Dec 7, 2026: 5 new ideas from a ChatGPT ideation pass thro
 
 Weekly scrum seeding, Dec 14, 2026: 5 new ideas from a ChatGPT ideation pass through the signed-in Codex channel. Three autonomous items kept (A34, A35, A36). Two raw ideas dropped as duplicates of Done work: a search-result destination check duplicates A14, A16, and A28, and a shared-link preview review duplicates A5, which already completed and verified the social preview tags.
 
+Weekly scrum seeding, Dec 21, 2026: 5 new ideas from a ChatGPT ideation pass through the signed-in Codex channel. Two autonomous items kept (A37, A38). Three raw ideas dropped as duplicates of Done work: a broken-image visual check duplicates A30, a keyboard navigation walkthrough duplicates A2 and A35, and a change-impact guide duplicates A29.
+
+- A37 Deployment content comparison. Add a check that compares the deployed homepage substantive text with the repository version, flagging a successful deployment that serves stale content. Repo only. P7 E3 Rank 61.
 - A36 Deployment rollback note. Document the short verified steps to restore the last known good version if a future edit publishes incorrect information or breaks the page. Repo only. P6 E2 Rank 54.
+- A38 External destination identity review. Keep a repo only checklist for manually confirming that LinkedIn and the other linked profiles still belong to Rhett when automated link checks cannot verify their content. Repo only. P6 E2 Rank 54.
 
 ## Ready Gated
 
@@ -42,7 +46,8 @@ Weekly scrum, Dec 7, 2026: G3 was removed from this lane after Rhett answered it
 
 Weekly scrum, Dec 14, 2026: G2 was removed from this lane after Rhett approved the v1 copy and the draft MISSION.md as-is on Dec 8, 2026 (see Done). No new gated items were added this run.
 
-- G7 Name-search introduction refinement. Rhett approves a concise opening that makes his name, Boston location, current role, and focus immediately clear. Copy change, so gated. P9 E2 Rank 74.
+Weekly scrum, Dec 21, 2026: G7 was moved from this lane to Icebox after being asked twice without an answer (see Icebox). No new gated items were added this run.
+
 - G24 Periodic human fact review. Rhett approves a lightweight twice yearly human review of the public biography against his current circumstances, with any change proposed only when a fact has actually changed. Gated because only Rhett can confirm his own facts. P8 E2 Rank 74.
 - G1 Confirm the applicable Deloitte requirements for both sites, including outside activities, publishing, independence, and any impression of a separate advisory business. Rhett handles this internally. P10 E3 Rank 71.
 - G11 Search Console setup. Rhett approves ownership verification and sitemap submission so indexing and name-search visibility can be checked directly. Needs his account action. P8 E3 Rank 71.
@@ -63,6 +68,7 @@ Weekly scrum, Dec 14, 2026: G2 was removed from this lane after Rhett approved t
 
 ## Icebox
 
+- G7 Name-search introduction refinement, PARKED Dec 21, 2026. Rhett approves a concise opening that makes his name, Boston location, current role, and focus immediately clear. Copy change, so gated. P9 E2 Rank 74. Asked in the Dec 14, 2026 scrum report and again in the Dec 21, 2026 scrum report with no answer recorded. Parked under the rotation rule. Do not re-ask in weekly scrums. Revives only if Rhett raises it himself.
 - G3 Buy rhettdawson.com, CLOSED Dec 6, 2026. Rhett had the domain checked on Dec 6, 2026 and found it registered by someone else and parked on a sales lander. He declined to pursue the aftermarket and chose to keep the github.io address. P9 E4 Rank 78. Asked in the Nov 30, 2026 scrum report, then answered by Rhett on Dec 6, 2026. Do not re-ask in weekly scrums. Revives only if Rhett raises it himself.
 - G15 Compact dated public record in Background, PARKED Nov 23, 2026. Once a qualifying event exists, add up to three linked entries for verified talks, panels, bylines, or industry roles, replacing existing prose to preserve the word budget. Rhett approves each entry and link. P9 E3 Rank 81. Asked in the Nov 16, 2026 scrum report and again in the Nov 23, 2026 scrum report with no answer recorded. Parked under the rotation rule. Do not re-ask in weekly scrums. Revives if Rhett answers the Nov 23 question, raises it himself, or a qualifying event occurs.
 - G18 LinkedIn link to this site, PARKED Nov 2, 2026, DECLINED Nov 3, 2026. Rhett adds https://rhettd333.github.io/ to the website field on his LinkedIn profile, and optionally to one suitable LinkedIn introduction or featured item. P9 E1 Rank 87. Asked in the Oct 26, 2026 scrum report and again in the Nov 2, 2026 scrum report, then Rhett answered on Nov 3, 2026 with "No, leave it parked." Stays in Icebox by his explicit decision. Do not re-ask in weekly scrums. Revives only if Rhett raises it himself.
