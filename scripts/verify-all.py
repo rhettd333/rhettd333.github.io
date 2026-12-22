@@ -20,6 +20,7 @@ SCRIPTS = (
     "check-links.py",
     "check-indexability.py",
     "check-canonical.py",
+    "check-deployment-content.py",
     "check-page-weight.py",
     "check-asset-versions.py",
 )
