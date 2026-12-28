@@ -26,7 +26,10 @@ Weekly scrum seeding, Dec 14, 2026: 5 new ideas from a ChatGPT ideation pass thr
 
 Weekly scrum seeding, Dec 21, 2026: 5 new ideas from a ChatGPT ideation pass through the signed-in Codex channel. Two autonomous items kept (A37, A38). Three raw ideas dropped as duplicates of Done work: a broken-image visual check duplicates A30, a keyboard navigation walkthrough duplicates A2 and A35, and a change-impact guide duplicates A29.
 
+Weekly scrum seeding, Dec 28, 2026: 5 new ideas from a ChatGPT ideation pass through the signed-in Codex channel. One autonomous item kept (A39). One gated item kept (G25, in Ready Gated). Three raw ideas dropped: shareable section links duplicate the live section ids and were already dropped for that reason on Oct 26, Nov 16, and Nov 23, 2026, a content ownership note duplicates the live footer line that views are his own and do not represent his employer, and long-URL and offline recovery adds service worker machinery outside the plain static design in BRIEF.md while the aligned 404 page already covers bad URLs.
+
 - A38 External destination identity review. Keep a repo only checklist for manually confirming that LinkedIn and the other linked profiles still belong to Rhett when automated link checks cannot verify their content. Repo only. P6 E2 Rank 54.
+- A39 Browser translation check. Test the page with browser translation enabled and correct any markup that causes names or section content to be misinterpreted, with a repo only check if a repeatable gap is found. P5 E2 Rank 44.
 
 ## Ready Gated
 
@@ -46,6 +49,8 @@ Weekly scrum, Dec 14, 2026: G2 was removed from this lane after Rhett approved t
 
 Weekly scrum, Dec 21, 2026: G7 was moved from this lane to Icebox after being asked twice without an answer (see Icebox). No new gated items were added this run.
 
+Weekly scrum seeding, Dec 28, 2026: one gated item from the ChatGPT ideation pass: G25 (preferred name pronunciation). See the Dec 28, 2026 note in Ready Autonomous for the full dedupe.
+
 - G24 Periodic human fact review. Rhett approves a lightweight twice yearly human review of the public biography against his current circumstances, with any change proposed only when a fact has actually changed. Gated because only Rhett can confirm his own facts. P8 E2 Rank 74.
 - G1 Confirm the applicable Deloitte requirements for both sites, including outside activities, publishing, independence, and any impression of a separate advisory business. Rhett handles this internally. P10 E3 Rank 71.
 - G11 Search Console setup. Rhett approves ownership verification and sitemap submission so indexing and name-search visibility can be checked directly. Needs his account action. P8 E3 Rank 71.
@@ -61,6 +66,7 @@ Weekly scrum, Dec 21, 2026: G7 was moved from this lane to Icebox after being as
 - G17 Earned third-party quote. When a substantive, attributable quote about a public contribution exists, consider one short excerpt with the speaker's permission and a source link inside Background, replacing equivalent self-description prose. Pattern borrowed: Slumbers attributed quotes (competitor assessment Oct 24, 2026). P6 E3 Rank 51.
 - G23 Minimal save-contact card. Offer a downloadable vCard containing only already public details (name, Consultant role, Boston, and this website) with no phone number and no email address, so a new contact can save the identity page details in one tap. Contact details are gated, so Rhett approves the exact fields first. P6 E3 Rank 51.
 - G5 Add a short Now section saying what he is working on this season, refreshed by hand. Risk of going stale is the reason this is gated. P5 E4 Rank 38.
+- G25 Preferred name pronunciation. Rhett approves a concise pronunciation cue alongside his name if he thinks it would help new contacts say it correctly. A public claim about him, so gated. P4 E1 Rank 37.
 - G13 Personal visual identity. Rhett approves a restrained typography and color direction that makes the page feel recognizably his while preserving its simplicity. P5 E5 Rank 35.
 - G12 Portrait retake. Rhett approves a replacement portrait with a clear brief for expression, framing, lighting, and background. Supersedes the studio backdrop version only if he prefers the retake. P5 E6 Rank 32.
 
